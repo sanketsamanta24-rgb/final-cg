@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Comprehensive Application Form</title>
+  <link rel="stylesheet" href="style1.css" />
+</head>
+<body>
+  <main class="form-wrapper">
+    <header class="form-header">
+      <h1>Account & Profile Registration</h1>
+      <p>Complete the sections below to set up your full profile.</p>
+    </header>
+
+    <form action="#" method="POST" class="big-form">
+      <!-- Section 1: Personal Details -->
+      <fieldset class="form-section">
+        <legend>1. Personal Information</legend>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="firstName">First Name <span class="req">*</span></label>
+            <input type="text" id="firstName" name="firstName" placeholder="e.g. Aarav" required />
+          </div>
+
+          <div class="form-group">
+            <label for="lastName">Last Name <span class="req">*</span></label>
+            <input type="text" id="lastName" name="lastName" placeholder="e.g. Sharma" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Email Address <span class="req">*</span></label>
+            <input type="email" id="email" name="email" placeholder="aarav@example.com" required />
+          </div>
+
+          <div class="form-group">
+            <label for="phone">Phone Number <span class="req">*</span></label>
+            <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required />
+          </div>
+
+          <div class="form-group">
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" />
+          </div>
+
+          <div class="form-group">
+            <label for="gender">Gender</label>
+            <select id="gender" name="gender">
+              <option value="" disabled selected>Select an option</option>
+              <option value="female">Female</option>
+              <option value="male">Male</option>
+              <option value="non-binary">Non-binary</option>
+              <option value="prefer-not">Prefer not to say</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Section 2: Address -->
+      <fieldset class="form-section">
+        <legend>2. Residential Address</legend>
+        <div class="grid-2">
+          <div class="form-group full-width">
+            <label for="street">Street Address <span class="req">*</span></label>
+            <input type="text" id="street" name="street" placeholder="Flat 4B, Park Street" required />
+          </div>
+
+          <div class="form-group">
+            <label for="city">City <span class="req">*</span></label>
+            <input type="text" id="city" name="city" placeholder="Kolkata" required />
+          </div>
+
+          <div class="form-group">
+            <label for="state">State / Province <span class="req">*</span></label>
+            <input type="text" id="state" name="state" placeholder="West Bengal" required />
+          </div>
+
+          <div class="form-group">
+            <label for="zip">Postal / ZIP Code <span class="req">*</span></label>
+            <input type="text" id="zip" name="zip" placeholder="700016" required />
+          </div>
+
+          <div class="form-group">
+            <label for="country">Country</label>
+            <select id="country" name="country">
+              <option value="IN" selected>India</option>
+              <option value="US">United States</option>
+              <option value="UK">United Kingdom</option>
+              <option value="CA">Canada</option>
+              <option value="AU">Australia</option>
+            </select>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Section 3: Professional & Account Details -->
+      <fieldset class="form-section">
+        <legend>3. Professional & Account Setup</legend>
+        <div class="grid-2">
+          <div class="form-group">
+            <label for="role">Primary Role</label>
+            <input type="text" id="role" name="role" placeholder="e.g. Frontend Developer" />
+          </div>
+
+          <div class="form-group">
+            <label for="experience">Years of Experience</label>
+            <input type="number" id="experience" name="experience" min="0" max="50" placeholder="3" />
+          </div>
+
+          <div class="form-group">
+            <label for="portfolio">Portfolio / Website URL</label>
+            <input type="url" id="portfolio" name="portfolio" placeholder="https://yourwebsite.com" />
+          </div>
+
+          <div class="form-group">
+            <label for="resume">Upload Resume / ID (PDF)</label>
+            <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" />
+          </div>
+
+          <div class="form-group full-width">
+            <label for="bio">Short Bio / Notes</label>
+            <textarea id="bio" name="bio" rows="4" placeholder="Tell us a bit about your background and goals..."></textarea>
+          </div>
+        </div>
+      </fieldset>
+
+      <!-- Section 4: Preferences & Consent -->
+      <fieldset class="form-section">
+        <legend>4. Preferences & Confirmation</legend>
+        <div class="form-group">
+          <span class="group-label">Preferred Contact Method</span>
+          <div class="inline-options">
+            <label class="choice-label">
+              <input type="radio" name="contactMethod" value="email" checked /> Email
+            </label>
+            <label class="choice-label">
+              <input type="radio" name="contactMethod" value="phone" /> Phone Call
+            </label>
+            <label class="choice-label">
+              <input type="radio" name="contactMethod" value="whatsapp" /> WhatsApp / SMS
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group">
+          <span class="group-label">Areas of Interest</span>
+          <div class="inline-options">
+            <label class="choice-label">
+              <input type="checkbox" name="interests" value="design" /> UI/UX Design
+            </label>
+            <label class="choice-label">
+              <input type="checkbox" name="interests" value="engineering" /> Web Engineering
+            </label>
+            <label class="choice-label">
+              <input type="checkbox" name="interests" value="product" /> Product Management
+            </label>
+          </div>
+        </div>
+
+        <div class="form-group consent-box">
+          <label class="choice-label">
+            <input type="checkbox" name="terms" required />
+            I confirm that the information provided is accurate and agree to the Terms of Service. <span class="req">*</span>
+          </label>
+        </div>
+      </fieldset>
+
+      <!-- Form Actions -->
+      <div class="form-actions">
+        <button type="reset" class="btn btn-secondary">Clear Form</button>
+        <button type="submit" class="btn btn-primary">Submit Application</button>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
